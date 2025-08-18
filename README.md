@@ -6,6 +6,8 @@
 [![Docker Ready](https://img.shields.io/badge/docker-ready-blue)](Dockerfile)
 [![MCP Compatible](https://img.shields.io/badge/MCP-compatible-brightgreen)](https://modelcontextprotocol.io/)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/jaipandya/producthunt-mcp-server)](https://archestra.ai/mcp-catalog/jaipandya__producthunt-mcp-server)
+
 > **A plug-and-play [MCP](https://modelcontextprotocol.io/) server for Product Hunt**
 
 ---
