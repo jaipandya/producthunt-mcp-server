@@ -8,6 +8,10 @@
 
 > **A plug-and-play [MCP](https://modelcontextprotocol.io/) server for Product Hunt**
 
+<a href="https://glama.ai/mcp/servers/@jaipandya/producthunt-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jaipandya/producthunt-mcp-server/badge" alt="product-hunt-mcp MCP server" />
+</a>
+
 ---
 
 ## 📦 Quick Install
