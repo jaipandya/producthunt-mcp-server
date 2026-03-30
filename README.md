@@ -251,3 +251,8 @@ The Product Hunt API has rate limits that this client respects. If you encounter
 ## 📜 License
 
 MIT
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/jaipandya-producthunt-mcp-server).
+
