@@ -164,8 +164,11 @@ class SchemaValidator:
             None if validation passes, or an error dictionary if validation fails
         """
         # Special requirement validation
+        # Use get() instead of pop() to avoid mutating the global schema dict,
+        # which would cause requires_one_of validation to be skipped on
+        # subsequent calls to the same tool.
         if "requires_one_of" in schema:
-            param_groups = schema.pop("requires_one_of")
+            param_groups = schema.get("requires_one_of", [])
             for group in param_groups:
                 error = ParameterValidator.requires_one_of(params, group)
                 if error:
@@ -175,8 +178,8 @@ class SchemaValidator:
         for param_name, rules in schema.items():
             param_value = params.get(param_name)
 
-            # Skip reserved keys that aren't parameters
-            if param_name.startswith("_"):
+            # Skip reserved/meta keys that aren't parameters
+            if param_name == "requires_one_of" or param_name.startswith("_"):
                 continue
 
             # Extract validation rules
